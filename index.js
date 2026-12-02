@@ -29,7 +29,7 @@ async function getProfile() {
           myp.style.color="white";
           profileCard.style.display = "none";
 
-         let response=await fetch(`http://localhost:8080/getPro/${username}`);
+         let response=await fetch(`https://github-finder-backend-1sxz.onrender.com/getPro/${username}`);
 
            if (!response.ok) {
                if (response.status === 404) {
